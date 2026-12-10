@@ -4,7 +4,7 @@
 
 *Turning one business's industrial by-products into another's raw materials, in Sri Lanka.*
 
-
+Backend: https://github.com/MaheraKeshan/Re-Source-AI-Powered-B2B-SaaS-Marketplace-Backend-
 ## 📖 Overview
 
 **Re-Source** is a cloud-based, multi-tenant Software-as-a-Service (SaaS) marketplace that facilitates **industrial symbiosis** in Sri Lanka, a model where the waste stream of one organization becomes the input of another.
